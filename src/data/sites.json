@@ -928,6 +928,20 @@
     "tags": ["AI 生成", "格式转换"]
   },
   {
+    "id": "stylesvg",
+    "name": "StyleSVG",
+    "titleZh": "StyleSVG - AI 图片转 SVG，适配 Cricut / 激光雕刻 / 刺绣",
+    "url": "https://stylesvg.com",
+    "description": {
+      "zh": "AI 驱动的 PNG 转 SVG 工具，输出闭合矢量路径并自动抠图，支持导出 SVG、PDF、EPS、DXF 及刺绣文件，适合 Cricut、激光雕刻和印刷",
+      "en": "AI PNG-to-SVG converter producing clean closed paths with background removal, exporting SVG, PDF, EPS, DXF and embroidery formats for Cricut, laser and print"
+    },
+    "logo": "stylesvg_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "AI 生成", "批量处理"],
+    "pricing": "freemium"
+  },
+  {
     "id": "recraft",
     "name": "Recraft",
     "titleZh": "Recraft - AI 矢量设计工具，文生矢量图与图片矢量化",
