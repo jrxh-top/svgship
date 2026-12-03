@@ -116,7 +116,7 @@ export default function AboutPage() {
               </p>
               <div className="mt-4 flex gap-3">
                 <a
-                  href="https://github.com/svgship/svgship"
+                  href="https://github.com/jrxh-top/svgship"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition-all duration-200"

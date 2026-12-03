@@ -11,7 +11,7 @@
 
 export const SITE_URL = 'https://www.svgship.com';
 
-export const GITHUB_REPO = 'https://github.com/svgship/svgship';
+export const GITHUB_REPO = 'https://github.com/jrxh-top/svgship';
 
 /** 默认语言。x-default 与无 locale 前缀的重定向都指向它。 */
 export const DEFAULT_LOCALE = 'en';

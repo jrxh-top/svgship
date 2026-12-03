@@ -73,7 +73,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const githubResponse = await fetch('https://api.github.com/repos/svgship/svgship/issues', {
+    const githubResponse = await fetch('https://api.github.com/repos/jrxh-top/svgship/issues', {
       method: 'POST',
       headers: {
         Authorization: `Bearer ${githubToken}`,
