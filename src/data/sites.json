@@ -889,6 +889,20 @@
     "tags": ["抽象图案", "矢量纹理", "免费可商用"]
   },
   {
+    "id": "neatbo-svg-pattern-generator",
+    "name": "Neatbo SVG Pattern Generator",
+    "titleZh": "Neatbo SVG 图案生成器 - 免费生成可平铺的 SVG 背景纹理",
+    "url": "https://neatbo.com/color/svg-pattern-generator",
+    "description": {
+      "zh": "免费的浏览器本地 SVG 图案生成器，提供圆点、网格、斜线三种底纹，可设置尺寸与颜色，下载单个平铺 SVG 或复制 CSS 背景代码",
+      "en": "Free browser-based SVG pattern generator with dot, grid and diagonal motifs; set tile size and colors, then download a one-tile SVG or copy the CSS"
+    },
+    "logo": "neatbo_favicon.ico",
+    "category": "illustrations",
+    "tags": ["背景生成器", "抽象图案"],
+    "pricing": "free"
+  },
+  {
     "id": "svg-optimizer",
     "name": "SVG Optimizer",
     "titleZh": "SVG 在线压缩工具 - 无损减小 SVG 文件体积",
