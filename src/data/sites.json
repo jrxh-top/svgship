@@ -893,6 +893,7 @@
     "name": "Neatbo SVG Pattern Generator",
     "titleZh": "Neatbo SVG 图案生成器 - 免费生成可平铺的 SVG 背景纹理",
     "url": "https://neatbo.com/color/svg-pattern-generator",
+    "updatedAt": "2026-12-04",
     "description": {
       "zh": "免费的浏览器本地 SVG 图案生成器，提供圆点、网格、斜线三种底纹，可设置尺寸与颜色，下载单个平铺 SVG 或复制 CSS 背景代码",
       "en": "Free browser-based SVG pattern generator with dot, grid and diagonal motifs; set tile size and colors, then download a one-tile SVG or copy the CSS"
@@ -946,6 +947,7 @@
     "name": "StyleSVG",
     "titleZh": "StyleSVG - AI 图片转 SVG，适配 Cricut / 激光雕刻 / 刺绣",
     "url": "https://stylesvg.com",
+    "updatedAt": "2026-12-04",
     "description": {
       "zh": "AI 驱动的 PNG 转 SVG 工具，输出闭合矢量路径并自动抠图，支持导出 SVG、PDF、EPS、DXF 及刺绣文件，适合 Cricut、激光雕刻和印刷",
       "en": "AI PNG-to-SVG converter producing clean closed paths with background removal, exporting SVG, PDF, EPS, DXF and embroidery formats for Cricut, laser and print"
@@ -954,6 +956,21 @@
     "category": "tools",
     "tags": ["格式转换", "AI 生成", "批量处理"],
     "pricing": "freemium"
+  },
+  {
+    "id": "svgdraft",
+    "name": "SVGDraft",
+    "titleZh": "SVGDraft - 文字生成可编辑 SVG 的 AI 工具，支持 4/8/16 色描摹",
+    "url": "https://svgdraft.com",
+    "updatedAt": "2026-12-04",
+    "description": {
+      "zh": "输入文字描述生成图像，并在浏览器中按 4、8、16 色描摹为可编辑的 SVG 路径，免费每天 3 次、无需注册",
+      "en": "Turn a text prompt into an image, then trace it into editable SVG paths with 4, 8 or 16 colors in the browser; three free drafts a day, no sign-up"
+    },
+    "logo": "svgdraft_favicon.ico",
+    "category": "tools",
+    "tags": ["AI 生成", "格式转换"],
+    "pricing": "free"
   },
   {
     "id": "recraft",
