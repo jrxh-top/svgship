@@ -973,6 +973,21 @@
     "pricing": "free"
   },
   {
+    "id": "unlimited-svg",
+    "name": "Unlimited SVG",
+    "titleZh": "Unlimited SVG - 百度开源模型的批量图片转 SVG 服务",
+    "url": "https://unlimited-svg.net",
+    "updatedAt": "2026-12-10",
+    "description": {
+      "zh": "基于百度开源 Unlimited SVG 模型的批量图片矢量化服务，可将 PNG、JPG、WebP 转为可分层编辑的 SVG 并打包 ZIP 下载；需注册，免费仅 1 次且导出带水印，转换在服务端完成",
+      "en": "Batch image-to-SVG service built on Baidu's open-source Unlimited SVG model: converts PNG, JPG and WebP into layered, editable SVG with ZIP export; account required, one free watermarked conversion, processing happens server-side"
+    },
+    "logo": "unlimitedsvg_favicon.png",
+    "category": "tools",
+    "tags": ["AI 生成", "格式转换", "批量处理"],
+    "pricing": "freemium"
+  },
+  {
     "id": "recraft",
     "name": "Recraft",
     "titleZh": "Recraft - AI 矢量设计工具，文生矢量图与图片矢量化",
