@@ -999,6 +999,21 @@
     "tags": ["编辑器", "开发者工具", "批量处理", "React", "Vue", "MCP"]
   },
   {
+    "id": "foldparcel",
+    "name": "FoldParcel",
+    "titleZh": "FoldParcel - 按尺寸生成包装盒 SVG 展开图，支持 8 种盒型",
+    "url": "https://foldparcel.site/",
+    "updatedAt": "2026-12-10",
+    "description": {
+      "zh": "输入长宽高与纸厚即可生成包装盒展开图，预览裁切与折线，并下载按实际尺寸打印的 SVG 或分页 PDF，支持插舌盒、天地盖、纸袋等 8 种结构，无需注册",
+      "en": "Turn dimensions and board thickness into packaging templates, preview cut and fold lines, and download actual-size SVG or tiled PDF; eight structures including tuck box and two-piece box, no sign-up"
+    },
+    "logo": "foldparcel_favicon.svg",
+    "category": "tools",
+    "tags": ["代码生成", "包装", "SVG 生成器"],
+    "pricing": "free"
+  },
+  {
     "id": "freecodecamp-svg",
     "name": "freeCodeCamp SVG Guide",
     "titleZh": "freeCodeCamp SVG 教程 - 免费入门到进阶",

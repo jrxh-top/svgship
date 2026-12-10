@@ -38,6 +38,8 @@ const tagTranslations: Record<string, { zh: string; en: string }> = {
   React: { zh: 'React', en: 'React' },
   Vue: { zh: 'Vue', en: 'Vue' },
   MCP: { zh: 'MCP', en: 'MCP' },
+  包装: { zh: '包装', en: 'Packaging' },
+  'SVG 生成器': { zh: 'SVG 生成器', en: 'SVG Generator' },
 
   // ── Learn ──
   基础入门: { zh: '基础入门', en: 'Basics' },
