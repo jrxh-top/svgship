@@ -40,6 +40,7 @@ const tagTranslations: Record<string, { zh: string; en: string }> = {
   MCP: { zh: 'MCP', en: 'MCP' },
   包装: { zh: '包装', en: 'Packaging' },
   'SVG 生成器': { zh: 'SVG 生成器', en: 'SVG Generator' },
+  图表: { zh: '图表', en: 'Diagrams' },
 
   // ── Learn ──
   基础入门: { zh: '基础入门', en: 'Basics' },

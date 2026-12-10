@@ -1014,6 +1014,21 @@
     "pricing": "free"
   },
   {
+    "id": "gee-graphviz",
+    "name": "Gee Graphviz Online",
+    "titleZh": "Gee Graphviz Online - 浏览器内 DOT 转 SVG 图表编辑器",
+    "url": "https://gee.app/tools/graphviz-online/",
+    "updatedAt": "2026-12-10",
+    "description": {
+      "zh": "在线编写 Graphviz DOT 源码，用本地 WASM 即时渲染为图表并导出 SVG 或 PNG，源码不上传、无需注册",
+      "en": "Write Graphviz DOT source and render it to a diagram in the browser with local WASM, then export SVG or PNG — no source upload, no sign-up"
+    },
+    "logo": "gee_favicon.svg",
+    "category": "tools",
+    "tags": ["代码生成", "格式转换", "图表"],
+    "pricing": "free"
+  },
+  {
     "id": "freecodecamp-svg",
     "name": "freeCodeCamp SVG Guide",
     "titleZh": "freeCodeCamp SVG 教程 - 免费入门到进阶",
