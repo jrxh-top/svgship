@@ -1066,5 +1066,19 @@
     "logo": "smashingmagazine_favicon.ico",
     "category": "tutorials",
     "tags": ["实战案例", "基础入门"]
+  },
+  {
+    "id": "uiskills-svg-icon-morph",
+    "name": "UI Skills SVG Icon Morph",
+    "titleZh": "UI Skills SVG 图标路径变形 - 可交互示例与完整 HTML 代码",
+    "url": "https://uiskills.design/effects/svg-icon-morph",
+    "updatedAt": "2026-12-10",
+    "description": {
+      "zh": "可交互的 SVG 图标路径变形示例：状态切换时约 200ms 路径插值，不兼容路径自动交叉淡化，并处理减少动态效果偏好，可复制完整 HTML 代码",
+      "en": "Interactive SVG icon morph demo: ~200ms path interpolation for compatible icons, a cross-fade fallback otherwise, reduced-motion handling, and copy-ready HTML"
+    },
+    "logo": "uiskills_favicon.png",
+    "category": "tutorials",
+    "tags": ["动画进阶", "实战案例", "路径与滤镜"]
   }
 ]
