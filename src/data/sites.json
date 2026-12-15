@@ -889,6 +889,20 @@
     "tags": ["抽象图案", "矢量纹理", "免费可商用"]
   },
   {
+    "id": "ilu",
+    "name": "Ilu",
+    "titleZh": "Ilu - 免费可商用的极简 SVG UI 插画库，支持在线改色与描边",
+    "url": "https://ilu.graphics",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "124 幅极简风格 SVG UI 插画，覆盖界面、SaaS、开发、安全等 15 个分类；可在浏览器内实时调整配色与描边粗细，再导出 SVG、PNG、EPS 或复制 JSX 代码，免费商用且无需署名",
+      "en": "124 minimalist SVG illustrations for UI work across 15 categories; adjust the palette and stroke width in the browser, then export SVG, PNG or EPS, or copy JSX — free for commercial use with no attribution"
+    },
+    "logo": "ilu_favicon.png",
+    "category": "illustrations",
+    "tags": ["场景插画", "免费可商用"]
+  },
+  {
     "id": "neatbo-svg-pattern-generator",
     "name": "Neatbo SVG Pattern Generator",
     "titleZh": "Neatbo SVG 图案生成器 - 免费生成可平铺的 SVG 背景纹理",
@@ -988,6 +1002,51 @@
     "pricing": "freemium"
   },
   {
+    "id": "mascotsvg",
+    "name": "MascotSVG",
+    "titleZh": "MascotSVG - 文字生成可编辑 SVG 吉祥物、图标集与表情包",
+    "url": "https://mascotsvg.com/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "输入文字描述并可选参考图，生成可编辑的 SVG 吉祥物、图标集与循环 GIF 表情，锁定角色可保持多姿势一致，并导出 SVG/PNG/GIF 包；注册送 2 个额度，之后按积分付费",
+      "en": "Turn a text prompt and optional reference image into editable SVG mascots, icon sets and looping GIF emotes; lock a character for consistent poses and export SVG, PNG and GIF packs — two free credits on sign-up, then paid credit packs"
+    },
+    "logo": "mascotsvg_favicon.svg",
+    "category": "tools",
+    "tags": ["AI 生成", "批量处理"],
+    "pricing": "freemium"
+  },
+  {
+    "id": "zutilium-svg-to-dxf",
+    "name": "Zutilium SVG to DXF Converter",
+    "titleZh": "Zutilium SVG to DXF Converter - 带缩放校验的 SVG 转 CAD 工具",
+    "url": "https://zutilium.com/tools/svg-to-dxf/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "在浏览器本地把 SVG 轮廓转换为毫米单位的 DXF 多段线，先核对物理缩放（96 px = 25.4 mm），并在导出前提示文字、图片和特效等不受支持的内容",
+      "en": "Convert SVG outlines into millimetre DXF polylines in the browser, check the 96 px = 25.4 mm scale, and review warnings for text, images and unsupported effects before exporting"
+    },
+    "logo": "zutilium_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "CAD"],
+    "pricing": "free"
+  },
+  {
+    "id": "svglayer",
+    "name": "SVGLayer",
+    "titleZh": "SVGLayer - 浏览器本地图片转分层 SVG，可按颜色编辑图层",
+    "url": "https://svglayer.com/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "在浏览器本地把 PNG、JPG、WebP、GIF 按颜色描摹为分层 SVG，可逐层隐藏、删除或改色后再导出；无需上传、注册，免费且无水印",
+      "en": "Trace PNG, JPG, WebP and GIF into color-grouped layered SVG in the browser, hide, delete or recolor layers before export; free, no upload, no account, no watermark"
+    },
+    "logo": "svglayer_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "编辑器"],
+    "pricing": "free"
+  },
+  {
     "id": "recraft",
     "name": "Recraft",
     "titleZh": "Recraft - AI 矢量设计工具，文生矢量图与图片矢量化",
@@ -1041,6 +1100,36 @@
     "logo": "gee_favicon.svg",
     "category": "tools",
     "tags": ["代码生成", "格式转换", "图表"],
+    "pricing": "free"
+  },
+  {
+    "id": "gee-svg-optimizer",
+    "name": "Gee SVG Optimizer",
+    "titleZh": "Gee SVG Optimizer - 浏览器本地清理与压缩 SVG 代码",
+    "url": "https://gee.app/tools/svg-optimizer/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "在浏览器本地移除 SVG 中的脚本、事件属性、编辑器元数据、注释与冗余空白，并显示压缩比例后导出；文件不上传、无需注册，属安全清理而非 SVGO 级路径优化",
+      "en": "Strip scripts, event attributes, editor metadata, comments and redundant whitespace from SVG in the browser, see the savings, then download; no upload or sign-up, a safety-focused cleanup rather than SVGO-level path optimization"
+    },
+    "logo": "gee_favicon.svg",
+    "category": "tools",
+    "tags": ["优化压缩", "隐私"],
+    "pricing": "free"
+  },
+  {
+    "id": "svg-lily-bouquet-studio",
+    "name": "SVG Lily Bouquet Studio",
+    "titleZh": "SVG Lily Bouquet Studio - 在线编排百合花束并导出 SVG",
+    "url": "https://shivammahajan.com/bouquet/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "在画布上摆放、旋转插画风格的百合、花苞与枝叶，完成后导出 SVG，或生成可重新打开同一束花的分享链接；全部在浏览器本地完成，无需注册",
+      "en": "Arrange illustrated lilies, buds and stems on a canvas, rotate each piece, then export the bouquet as SVG or share a link that reopens the same arrangement; everything runs locally in the browser with no sign-up"
+    },
+    "logo": "shivammahajan_favicon.svg",
+    "category": "tools",
+    "tags": ["编辑器", "SVG 导出"],
     "pricing": "free"
   },
   {

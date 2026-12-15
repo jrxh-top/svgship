@@ -41,6 +41,9 @@ const tagTranslations: Record<string, { zh: string; en: string }> = {
   包装: { zh: '包装', en: 'Packaging' },
   'SVG 生成器': { zh: 'SVG 生成器', en: 'SVG Generator' },
   图表: { zh: '图表', en: 'Diagrams' },
+  隐私: { zh: '隐私', en: 'Privacy' },
+  'SVG 导出': { zh: 'SVG 导出', en: 'SVG Export' },
+  CAD: { zh: 'CAD', en: 'CAD' },
 
   // ── Learn ──
   基础入门: { zh: '基础入门', en: 'Basics' },
