@@ -1273,5 +1273,21 @@
     "tags": ["动画", "编辑器"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "wordshapelab",
+    "name": "WordShapeLab",
+    "titleZh": "WordShapeLab - 把词表排成心形/星形/苹果/树状词云，导出 SVG/PNG/PDF",
+    "url": "https://wordshapelab.online/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "在浏览器里把一段文字或带权重的词表排成心形、星形、苹果、树等 8 种形状的词云，可调整字号层级与配色，免费导出 SVG、PNG 或 PDF，无需注册，文字不上传",
+      "en": "Arrange a text or weighted word list into a word cloud shaped like a heart, star, apple, tree or one of eight built-in shapes, tune which words stand out and the colors, then export SVG, PNG or PDF for free — no account, with text processed on the device"
+    },
+    "logo": "wordshapelab_favicon.svg",
+    "category": "tools",
+    "tags": ["SVG 导出", "词云", "字体排版"],
+    "pricing": "free",
+    "featured": false
   }
 ]
