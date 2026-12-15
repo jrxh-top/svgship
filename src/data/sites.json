@@ -1228,5 +1228,34 @@
     "logo": "tarotproof_favicon.svg",
     "category": "tutorials",
     "tags": ["实战案例"]
+  },
+  {
+    "id": "studioverdict-ai-vector-generation",
+    "name": "Studio Verdict AI Vector Generation Guide",
+    "titleZh": "Studio Verdict AI 矢量生成指南 - SVG 生成、描摹与交付前检查",
+    "url": "https://studioverdict.app/guides/ai-vector-generation-svg/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "关于何时该用原生 SVG 生成、何时描摹现有位图、何时直接交付 PNG 的实操指南，包含可编辑形状验收方法，以及 Canva / Figma 交接前检查清单；结论均附来源与复核日期",
+      "en": "A practical guide to choosing between native SVG generation, tracing an existing raster and delivering a PNG, with editability checks and pre-handoff acceptance lists for Canva and Figma; claims are sourced and dated"
+    },
+    "category": "tutorials",
+    "tags": ["实战案例", "工具教程"]
+  },
+  {
+    "id": "snapcutfile",
+    "name": "SnapCutFile",
+    "titleZh": "SnapCutFile - 浏览器把 PNG/JPG 描摹成可切割的填充 SVG 与 DXF",
+    "url": "https://snapcutfile.com",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "在浏览器本地把 PNG、JPG、WEBP 描摹成闭合填色轮廓，导出 Cricut/Silhouette 用的填充 SVG、轮廓 SVG，以及 Glowforge/LightBurn 用的 DXF；带水印预览免费，下载按 $4.99/文件或订阅付费",
+      "en": "Trace a PNG, JPG, or WEBP in the browser into closed filled shapes, then export a cut-ready filled SVG for Cricut/Silhouette, an outline SVG, and a DXF for Glowforge/LightBurn; watermarked previews are free, downloads cost $4.99 per file or a subscription"
+    },
+    "logo": "snapcutfile_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "CAD"],
+    "pricing": "paid",
+    "featured": false
   }
 ]
