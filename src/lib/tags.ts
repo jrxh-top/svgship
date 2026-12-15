@@ -44,6 +44,7 @@ const tagTranslations: Record<string, { zh: string; en: string }> = {
   隐私: { zh: '隐私', en: 'Privacy' },
   'SVG 导出': { zh: 'SVG 导出', en: 'SVG Export' },
   CAD: { zh: 'CAD', en: 'CAD' },
+  ViewBox: { zh: 'ViewBox', en: 'ViewBox' },
 
   // ── Learn ──
   基础入门: { zh: '基础入门', en: 'Basics' },

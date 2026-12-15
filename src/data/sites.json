@@ -1047,6 +1047,21 @@
     "pricing": "free"
   },
   {
+    "id": "uvs-svg-viewbox-calculator",
+    "name": "UVs SVG ViewBox Calculator",
+    "titleZh": "UVs SVG ViewBox 与内边距计算器 - 视口坐标映射与缩放计算",
+    "url": "https://uvstoolhub.com/tools/svg-viewbox-calculator/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "把 SVG viewBox 中的点映射到视口坐标或反向换算，计算 preserveAspectRatio 的缩放与平移，并按已知内容边界生成带内边距的新 viewBox；纯浏览器计算，无需上传或注册",
+      "en": "Map points between an SVG viewBox and its viewport, compute preserveAspectRatio scale and translation, and derive a padded viewBox from known content bounds; runs entirely in the browser with no upload or sign-up"
+    },
+    "logo": "uvstoolhub_favicon.png",
+    "category": "tools",
+    "tags": ["开发者工具", "ViewBox"],
+    "pricing": "free"
+  },
+  {
     "id": "recraft",
     "name": "Recraft",
     "titleZh": "Recraft - AI 矢量设计工具，文生矢量图与图片矢量化",
