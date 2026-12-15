@@ -1062,6 +1062,21 @@
     "pricing": "free"
   },
   {
+    "id": "qilivo-svg-to-png",
+    "name": "Qilivo SVG to PNG",
+    "titleZh": "Qilivo SVG to PNG - 浏览器本地 SVG 转 PNG，MIT 开源",
+    "url": "https://qilivo.com/en/converters/svg-to-png/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "在浏览器本地把自包含 SVG 渲染为指定宽度的 PNG（文件上限 1 MiB），不上传、无需注册；项目以 MIT 协议开源，源码可下载",
+      "en": "Render a self-contained SVG into a PNG at a chosen width entirely in the browser (up to 1 MiB), with no upload or account; the project is MIT-licensed open source with downloadable source"
+    },
+    "logo": "qilivo_favicon.png",
+    "category": "tools",
+    "tags": ["格式转换"],
+    "pricing": "free"
+  },
+  {
     "id": "recraft",
     "name": "Recraft",
     "titleZh": "Recraft - AI 矢量设计工具，文生矢量图与图片矢量化",
