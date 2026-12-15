@@ -1199,5 +1199,19 @@
     "logo": "uiskills_favicon.png",
     "category": "tutorials",
     "tags": ["动画进阶", "实战案例", "路径与滤镜"]
+  },
+  {
+    "id": "tarotproof-card-back-svg",
+    "name": "TarotProof Card Back SVG Templates",
+    "titleZh": "TarotProof 牌背 SVG 模板 - 用 <use> 实现 180° 旋转对称",
+    "url": "https://tarotproof.com/printing/card-back-svg/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "两套可直接下载的塔罗牌背 SVG 模板（70×120 mm 与 63×88 mm，含 3 mm 出血），用 <use> 把上半部图案旋转 180° 复用为下半部，并讲解旋转中心设置与导出前隐藏裁切参考线",
+      "en": "Two free tarot card back SVG templates (70×120 mm and 63×88 mm with 3 mm bleed) that reuse the top motif through a 180° <use> rotation, plus notes on setting the rotation centre and hiding trim guides before export"
+    },
+    "logo": "tarotproof_favicon.svg",
+    "category": "tutorials",
+    "tags": ["实战案例"]
   }
 ]
