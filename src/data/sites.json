@@ -1257,5 +1257,21 @@
     "tags": ["格式转换", "CAD"],
     "pricing": "paid",
     "featured": false
+  },
+  {
+    "id": "vectorbop",
+    "name": "VectorBop",
+    "titleZh": "VectorBop - 浏览器把 SVG 做成踩点循环动画，导出 SVG/GIF/MP4",
+    "url": "https://vectorbop.top/",
+    "updatedAt": "2026-12-15",
+    "description": {
+      "zh": "在浏览器里把静态 SVG 或 JPG/PNG/WEBP 套上摇头、弹跳、旋转、脉冲等动作，按 120 BPM 踩点录制 16 拍，免费导出循环动画 SVG、400 px GIF 或 720 px MP4，无水印、无需注册，作品不上传",
+      "en": "Apply head bop, bounce, spin, pulse and float moves to a static SVG or a JPG/PNG/WEBP, record 16 beats at 120 BPM, then export a looping animated SVG, a 400 px GIF or a 720 px MP4 for free — no watermark, no account, and your artwork never leaves the device"
+    },
+    "logo": "vectorbop_favicon.svg",
+    "category": "tools",
+    "tags": ["动画", "编辑器"],
+    "pricing": "free",
+    "featured": false
   }
 ]
