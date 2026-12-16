@@ -50,6 +50,7 @@ const tagTranslations: Record<string, { zh: string; en: string }> = {
   矢量插画: { zh: '矢量插画', en: 'Vector Illustrations' },
   'SVG 图标': { zh: 'SVG 图标', en: 'SVG Icons' },
   信息图表: { zh: '信息图表', en: 'Infographics' },
+  草图风格: { zh: '草图风格', en: 'Sketch' },
 
   // ── Learn ──
   基础入门: { zh: '基础入门', en: 'Basics' },

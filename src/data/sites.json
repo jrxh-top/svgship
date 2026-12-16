@@ -1304,5 +1304,20 @@
     "category": "illustrations",
     "tags": ["矢量插画", "SVG 图标", "信息图表", "免费可商用"],
     "featured": false
+  },
+  {
+    "id": "qingicon",
+    "name": "QingIcon",
+    "titleZh": "QingIcon - 3900+ 开源免费中性 SVG 图标库，支持手绘草图风格",
+    "url": "https://qingicon.com/",
+    "updatedAt": "2026-12-16",
+    "description": {
+      "zh": "Apache 2.0 开源的中性风格 UI 图标库，3900+ 图标、34 个分类，含线性与填充（small/regular/large）四种变体，支持中英文关键词搜索，可在线调描边、尺寸与颜色并切换手绘草图风格，复制 SVG/React/Vue 或下载 SVG/PNG/WebP",
+      "en": "An Apache 2.0 neutral-style UI icon library with 3,900+ icons across 34 categories in line plus three fill weights, with bilingual search, live stroke/size/color controls and a hand-drawn sketch toggle, exporting SVG, React, Vue, PNG and WebP"
+    },
+    "logo": "qingicon_favicon.svg",
+    "category": "icons",
+    "tags": ["线性", "面性", "草图风格", "免费可商用"],
+    "featured": false
   }
 ]
