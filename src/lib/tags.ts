@@ -51,6 +51,9 @@ const tagTranslations: Record<string, { zh: string; en: string }> = {
   'SVG 图标': { zh: 'SVG 图标', en: 'SVG Icons' },
   信息图表: { zh: '信息图表', en: 'Infographics' },
   草图风格: { zh: '草图风格', en: 'Sketch' },
+  描摹: { zh: '描摹', en: 'Tracing' },
+  单词搜索: { zh: '单词搜索', en: 'Word Search' },
+  打印素材: { zh: '打印素材', en: 'Printables' },
 
   // ── Learn ──
   基础入门: { zh: '基础入门', en: 'Basics' },

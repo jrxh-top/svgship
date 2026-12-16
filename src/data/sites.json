@@ -1319,5 +1319,37 @@
     "category": "icons",
     "tags": ["线性", "面性", "草图风格", "免费可商用"],
     "featured": false
+  },
+  {
+    "id": "lokadrop-image-to-svg",
+    "name": "LokaDrop Image to SVG",
+    "titleZh": "LokaDrop Image to SVG - 浏览器本地把 PNG/JPG 描摹成真实路径 SVG",
+    "url": "https://lokadrop.com/tools/image-to-svg",
+    "updatedAt": "2026-12-16",
+    "description": {
+      "zh": "在浏览器本地把 PNG、JPG、WebP、HEIC 描摹成真实 <path> 曲线的 SVG：支持 2–12 色调色板或黑白剪影、自动去除纯色背景、线框检查与分屏对比，可实时调平滑度并导出/复制 SVG，免费、无需账号、无水印，图片不上传",
+      "en": "Trace PNG, JPG, WebP or HEIC images into genuine <path> SVG curves in the browser, with a 2–12 color palette or black-and-white silhouette, edge background removal, wireframe inspection and split compare, then download or copy the SVG — free, no account, no watermark, and files never leave the device"
+    },
+    "logo": "lokadrop_favicon.png",
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "SVG 导出"],
+    "pricing": "free",
+    "featured": false
+  },
+  {
+    "id": "puzzlekitlab-christmas-word-search",
+    "name": "PuzzleKitLab Christmas Word Search SVG",
+    "titleZh": "PuzzleKitLab 圣诞单词搜索 - 25 词主题生成可打印填字页并导出矢量 SVG",
+    "url": "https://puzzlekitlab.site/themes/christmas/",
+    "updatedAt": "2026-12-16",
+    "description": {
+      "zh": "用 25 个圣诞词在浏览器本地生成 16×16 单词搜索，预览题目页、词表页与答案页，可调方向与字号，单页下载真实文本的矢量 SVG（非位图包装）或 PDF，免费、无需账号，自填词不上传",
+      "en": "Build a 16×16 Christmas word search from a 25-word theme in the browser, preview the puzzle, word list and answer key, adjust directions and type size, then download each page as a true vector SVG (real text, not a raster wrapper) or PDF — free, no account, and custom words stay on the device"
+    },
+    "logo": "puzzlekitlab_favicon.svg",
+    "category": "tools",
+    "tags": ["SVG 导出", "单词搜索", "打印素材"],
+    "pricing": "free",
+    "featured": false
   }
 ]
