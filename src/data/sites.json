@@ -1289,5 +1289,20 @@
     "tags": ["SVG 导出", "词云", "字体排版"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "vectorelements",
+    "name": "VectorElements Free Vectors",
+    "titleZh": "VectorElements 免费矢量库 - 插画、SVG 图标与信息图表免费下载可商用",
+    "url": "https://vectorelements.net/free-vectors/",
+    "updatedAt": "2026-12-16",
+    "description": {
+      "zh": "约 450 套免费矢量素材，涵盖扁平人物/场景插画、SVG 图标包与信息图表元素，每个素材页标注所含 AI、EPS、PDF、SVG、PNG 文件；免费许可可商用、无需署名、无需注册即可下载 ZIP，站点其余素材为订阅或单件付费",
+      "en": "Around 450 free vector sets covering flat character and scene illustrations, SVG icon packs and infographic elements, with each asset page listing its AI, EPS, PDF, SVG and PNG files; the free license is commercial-use with no attribution or sign-up, while the rest of the library is subscription or pay-per-asset"
+    },
+    "logo": "vectorelements_favicon.png",
+    "category": "illustrations",
+    "tags": ["矢量插画", "SVG 图标", "信息图表", "免费可商用"],
+    "featured": false
   }
 ]
