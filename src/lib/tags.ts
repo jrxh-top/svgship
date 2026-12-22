@@ -55,6 +55,7 @@ const tagTranslations: Record<string, { zh: string; en: string }> = {
   单词搜索: { zh: '单词搜索', en: 'Word Search' },
   打印素材: { zh: '打印素材', en: 'Printables' },
   切割: { zh: '切割', en: 'Cutting' },
+  练习纸: { zh: '练习纸', en: 'Worksheets' },
 
   // ── Learn ──
   基础入门: { zh: '基础入门', en: 'Basics' },

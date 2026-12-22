@@ -1367,5 +1367,37 @@
     "tags": ["SVG 导出", "字体排版", "打印素材", "切割"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "tracepagelab-look-trace-copy",
+    "name": "TracePageLab Look Trace and Copy SVG",
+    "titleZh": "TracePageLab Look Trace and Copy - 生成描摹与仿写手写练习纸，导出矢量 SVG",
+    "url": "https://tracepagelab.online/tools/look-trace-copy/",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "在浏览器本地生成手写练习纸：每个词可依次显示实体范字、浅色描摹行与空白仿写格，支持调整重复次数、行序、字距与 A4/US Letter 纸张，可下载矢量 SVG、PDF 或可编辑 JSON 项目，免费、无需注册，自定义文字不上传",
+      "en": "Build handwriting worksheets in the browser with a solid model row, pale tracing row and blank copy lines for each word, tuning repetitions, row order, spacing and A4 or US Letter paper, then download a vector SVG, PDF or editable JSON project — free, no account, and custom text stays on the device"
+    },
+    "logo": "tracepagelab_favicon.svg",
+    "category": "tools",
+    "tags": ["SVG 导出", "字体排版", "练习纸"],
+    "pricing": "free",
+    "featured": false
+  },
+  {
+    "id": "logos-guide-png-to-svg",
+    "name": "PNG to SVG Converter by logos.guide",
+    "titleZh": "logos.guide PNG to SVG Converter - 浏览器本地把 PNG Logo 描摹为分色可编辑 SVG",
+    "url": "https://logos.guide/free-tools/png-to-svg",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "在浏览器本地把 PNG Logo 描摹为可编辑的 SVG 路径：支持彩色或单色模式、去除近白像素、三档细节与拖动分屏对比原图和描摹，可逐个色块改色并下载每个颜色一条 path 的纯矢量 SVG，免费、无需账号，图片不上传（上限 10 MB，最长边 1440 px）",
+      "en": "Trace a PNG logo into editable SVG paths in the browser, with color or monochrome modes, near-white removal, three detail levels, a draggable before/after comparison and per-color fill editing, then download a pure vector SVG with one path per color — free, no account, and files stay on the device (up to 10 MB, traced at 1,440 px max)"
+    },
+    "logo": "logosguide_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "SVG 导出", "品牌Logo"],
+    "pricing": "free",
+    "featured": false
   }
 ]
