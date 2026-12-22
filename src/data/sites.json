@@ -1446,5 +1446,21 @@
     "tags": ["格式转换", "描摹", "SVG 导出"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "tooly-svg-to-png",
+    "name": "Tooly SVG to PNG",
+    "titleZh": "Tooly SVG to PNG - 浏览器本地把 SVG 按指定宽度转成透明 PNG，支持批量 ZIP",
+    "url": "https://tooly.to/en/svg-to-png",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "在浏览器本地把 SVG 图标或插画光栅化为指定像素宽度的透明 PNG（高度按比例自动计算，留空则使用 SVG 原尺寸或 viewBox），支持一次添加多个文件并逐个下载或打包为 ZIP，单文件上限 20 MB，免费、无需登录，文件不上传",
+      "en": "Rasterize SVG icons and illustrations into transparent PNGs at an exact pixel width in the browser, with height derived from the SVG proportions or its own width/height or viewBox when left empty, convert multiple files at once and download individually or as a ZIP — free, no sign-in, no upload, up to 20 MB per SVG"
+    },
+    "logo": "tooly_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "批量处理"],
+    "pricing": "free",
+    "featured": false
   }
 ]
