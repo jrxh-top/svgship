@@ -1431,5 +1431,20 @@
     "tags": ["背景生成器", "矢量纹理", "SVG 导出", "免费可商用"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "tattoo-stencil-tools-svg-converter",
+    "name": "Tattoo Stencil Tools – SVG Converter",
+    "titleZh": "Tattoo Stencil Tools SVG Converter - 浏览器本地把纹身线稿描摹为实心填充 SVG 路径",
+    "url": "https://tattoostenciltools.com/tattoo-stencil-svg-converter",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "在浏览器本地把纹身线稿描摹为实心填充的 SVG 路径（像素描摹，非中心线）：可载入内置图案或上传 PNG/JPEG/WebP，调整墨色阈值、线宽、镜像与 A4/US Letter 纸张，缩放检查阶梯边缘后导出 SVG、PNG 或打印模板；转换免费、无需登录、图片不上传，站内独立的 AI 重绘功能按 credits 另行计费",
+      "en": "Turn tattoo line art into filled SVG paths in the browser (pixel trace, not centerline): load a built-in design or upload a PNG, JPEG or WebP, tune ink threshold, line weight, mirroring and A4 or US Letter paper, zoom to inspect stepped edges, then export SVG, PNG or a print-ready stencil — free with no sign-in and no image upload, while the separate AI redraw feature uses paid credits"
+    },
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "SVG 导出"],
+    "pricing": "free",
+    "featured": false
   }
 ]
