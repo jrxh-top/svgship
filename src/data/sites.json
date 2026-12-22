@@ -1351,5 +1351,21 @@
     "tags": ["SVG 导出", "单词搜索", "打印素材"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "free-bubble-letters",
+    "name": "Free Bubble Letters",
+    "titleZh": "Free Bubble Letters - 在线生成气泡字母，打印 PDF 或导出分层切割 SVG",
+    "url": "https://freebubbleletters.org/",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "输入名字或短语即可生成圆润气泡字，提供 3 种字体与单页/每字一页排版，可打印 PDF、下载 PNG，或导出带独立描边与填充图层的 SVG 切割文件适配 Cricut 与 Silhouette；免费可商用、无需注册，生成过程在浏览器本地完成",
+      "en": "Type a name or phrase to generate rounded bubble letters with three fonts and one-page or one-letter-per-page layouts, then print a PDF, download a PNG, or export an SVG cut file with separate outline and fill layers for Cricut and Silhouette — free for personal and commercial use, no account, and rendered in the browser"
+    },
+    "logo": "freebubbleletters_favicon.svg",
+    "category": "tools",
+    "tags": ["SVG 导出", "字体排版", "打印素材", "切割"],
+    "pricing": "free",
+    "featured": false
   }
 ]
