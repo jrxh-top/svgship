@@ -1462,5 +1462,21 @@
     "tags": ["格式转换", "批量处理"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "filepico-vectorize-image-to-svg",
+    "name": "FilePico – PNG and JPG to SVG",
+    "titleZh": "FilePico PNG/JPG 转 SVG - 浏览器本地把位图描摹为真实矢量路径",
+    "url": "https://filepico.com/en/tools/vectorize-image-to-svg/",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "在浏览器本地把 PNG、JPEG 或 WebP 位图描摹为真实矢量路径的 SVG：支持彩色（可限制颜色数量）或黑白阈值模式、简化/均衡/精细三档细节、去除近白像素与 100–400% 缩放对比，免费、无需注册，图片不上传（单文件上限 20 MiB / 24 MP / 单边 12,000 px，描摹前会缩减到 1,024 px 与 524,288 像素）",
+      "en": "Trace PNG, JPEG or WebP bitmaps into genuine SVG paths in the browser, with color mode (configurable color cap) or black-and-white threshold, three detail levels, near-white removal and 100–400% preview comparison, then download the SVG — free, no account, and images stay on the device (up to 20 MiB / 24 MP / 12,000 px per side; tracing downsamples to 1,024 px and 524,288 pixels)"
+    },
+    "logo": "filepico_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "SVG 导出"],
+    "pricing": "free",
+    "featured": false
   }
 ]
