@@ -1510,5 +1510,21 @@
     "tags": ["格式转换", "描摹", "SVG 导出", "CAD"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "familystories-avatars",
+    "name": "FamilyStories Avatars",
+    "titleZh": "FamilyStories Avatars - Open Peeps 头像扩展，本地生成 SVG 人物肖像",
+    "url": "https://github.com/vedadtaranin/familystories-avatars",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "基于 Open Peeps 与 DiceBear 的开源 SVG 头像扩展库：在浏览器或 Node.js 本地生成人物肖像，无需上传照片或联网，支持 102 种头部造型、16 种表情、11 种相框（圆形/方形共 22 种组合）、37 种眼镜与 36 种胡须选项，可自定义发色、肤色、服装与背景色，输出 24–4096 px 纯矢量 SVG；代码 MIT，原 Open Peeps 素材 CC0，新增插画与相框 CC BY 4.0（可商用，需署名）",
+      "en": "Open-source SVG avatar extension built on Open Peeps and DiceBear: render illustrated portraits locally in JavaScript or Node.js with no photo upload or network request, mixing 102 head styles, 16 expressions, 11 frames in circle or square (22 variants), 37 eyewear and 36 facial-hair options plus customizable hair, skin, clothing and background colors, and export pure vector SVG from 24 to 4096 px — MIT code, CC0 original Open Peeps artwork and CC BY 4.0 additions and frames (free for commercial use with attribution)"
+    },
+    "logo": "familystories_favicon.ico",
+    "category": "illustrations",
+    "tags": ["人物插画", "矢量插画", "SVG 生成器", "需署名"],
+    "pricing": "free",
+    "featured": false
   }
 ]
