@@ -1494,5 +1494,21 @@
     "tags": ["包装", "SVG 生成器", "切割", "打印素材"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "imagetosvg",
+    "name": "ImageToSVG",
+    "titleZh": "ImageToSVG - 在线图片转矢量 SVG，支持 DXF/EPS/PDF 导出，每日 10 张免费",
+    "url": "https://imagetosvg.app/",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "把 PNG、JPG、WebP 或 GIF 描摹为可编辑的矢量 SVG 路径，并可从同一结果导出 DXF、EPS 或 PDF：自动识别 Logo、线稿、剪影、像素画、渐变图标与签名并匹配合适参数，保留透明背景与渐变，免费版每日 10 张、单次一张、无需注册且无水印（单文件上限 10 MB，大图会缩到最长边 2,000 px，原尺寸保留在导出文件中）",
+      "en": "Trace PNG, JPG, WebP or GIF images into editable vector SVG paths and export DXF, EPS or PDF from the same traced result, with automatic detection of logos, line art, silhouettes, pixel art, gradient icons and signatures; transparent backgrounds and gradients are preserved, and the free tier allows 10 images a day (one at a time) with no sign-up and no watermark (up to 10 MB per file, large images are reduced to a 2,000 px long edge while keeping original dimensions in downloads)"
+    },
+    "logo": "imagetosvg_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "SVG 导出", "CAD"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
