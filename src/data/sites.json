@@ -1415,5 +1415,21 @@
     "tags": ["格式转换", "批量处理"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "saguaro-stack-pattern-studio",
+    "name": "Saguaro Stack Pattern Studio",
+    "titleZh": "Saguaro Stack Pattern Studio - 双色无缝图案生成器，导出 SVG/PNG 平铺与 12 英寸打印纸",
+    "url": "https://saguarostack.com/pattern-studio/",
+    "updatedAt": "2026-12-22",
+    "description": {
+      "zh": "在浏览器里从 8 种 AI 辅助图案中挑选一种，混搭两种油墨色、可选纸色与 0.25–1.5 英寸重复宽度，对比两种比例预览，免费导出无缝平铺的矢量 SVG、300 ppi 透明 PNG 或 12×12 英寸 PNG 打印纸；成品设计可商用且无需署名，但不可单独转售图案文件，设计参数不上传",
+      "en": "Pick one of eight AI-assisted motifs in the browser, mix two inks with an optional paper color, set a 0.25–1.5 in repeat and compare two scales, then export a seamless vector SVG tile, a 300 ppi transparent PNG tile or a 12×12 in PNG sheet — free for finished commercial work with no credit required (reselling standalone pattern files is not permitted), and design settings never leave the device"
+    },
+    "logo": "saguarostack_favicon.svg",
+    "category": "illustrations",
+    "tags": ["背景生成器", "矢量纹理", "SVG 导出", "免费可商用"],
+    "pricing": "free",
+    "featured": false
   }
 ]
