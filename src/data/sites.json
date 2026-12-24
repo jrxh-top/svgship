@@ -1558,5 +1558,21 @@
     "tags": ["打印素材", "SVG 导出"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "freefiletools-png-to-svg",
+    "name": "FreeFileTools PNG to SVG",
+    "titleZh": "FreeFileTools PNG to SVG - 浏览器本地把 PNG 描摹为单色可编辑 SVG",
+    "url": "https://freefiletools.app/png-to-svg",
+    "updatedAt": "2026-12-24",
+    "description": {
+      "zh": "在浏览器本地把 PNG 描摹为可编辑的单色 SVG：支持深色图形、浅色图形与透明背景 Alpha 三种模式，可调阈值（默认 128）、均衡/精细/简化三档轮廓细节与填充色，输出仅含单个复合路径（evenodd 填洞）的纯矢量 SVG，无位图嵌入，免费且无需注册，图片不会上传（上限 4 MP / 10 MB / 单边 3,072 px）",
+      "en": "Trace a PNG into an editable single-color SVG locally in the browser, with dark-on-light, light-on-dark and alpha-transparent modes, adjustable threshold (default 128), balanced, fine and simplified contour detail plus fill color; the download is a pure vector SVG with one compound path using even-odd holes and no embedded bitmap — free, no account, and images are never uploaded (up to 4 MP, 10 MB and 3,072 px per side)"
+    },
+    "logo": "freefiletools_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "SVG 导出", "隐私"],
+    "pricing": "free",
+    "featured": false
   }
 ]
