@@ -1574,5 +1574,21 @@
     "tags": ["格式转换", "描摹", "SVG 导出", "隐私"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "iz-svg-distress",
+    "name": "IZ SVG Distress",
+    "titleZh": "IZ SVG Distress - 浏览器本地给 SVG 轮廓做旧，导出可编辑矢量路径",
+    "url": "https://yapayzannet.wavybough64.chatgpt.site/en/svg-distress",
+    "updatedAt": "2026-12-24",
+    "description": {
+      "zh": "在浏览器本地把已转曲的 SVG 字形或闭合填充路径变成带侵蚀、斑驳颗粒和碎片的做旧矢量轮廓：每个重复图形获得独立且可复现的随机种子，可调失真强度、效果密度、侵蚀平衡与颗粒量，支持预览与缩放对比，并把结果导出为可编辑的纯矢量 SVG（保留分组变换与填色规则）；免费、无需账号、文件不离开设备，仅支持 svg/g/闭合填充 path，拒绝文字、描边、CSS、滤镜与位图，限制 240 KB、100 条路径与 18,000 个生成点",
+      "en": "Turn outlined SVG lettering and closed filled paths into individually distressed, editable vector contours in the browser: every repeated shape gets an independent deterministic seed, with adjustable distortion strength, effect density, erosion balance and grain amount, zoomable before/after preview, and export to pure vector SVG that keeps group transforms and fill rules — free, no account, and files stay on device; it accepts only svg, g and closed filled path elements, rejects text, strokes, CSS, filters and bitmaps, and is limited to 240 KB, 100 paths and 18,000 generated points"
+    },
+    "logo": "iz_favicon.svg",
+    "category": "tools",
+    "tags": ["SVG 导出", "字体排版", "编辑器"],
+    "pricing": "free",
+    "featured": false
   }
 ]
