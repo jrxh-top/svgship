@@ -1526,5 +1526,21 @@
     "tags": ["人物插画", "矢量插画", "SVG 生成器", "需署名"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "freesvg-tech",
+    "name": "FreeSVG.tech",
+    "titleZh": "FreeSVG.tech - 免费 SVG 切割文件库与浏览器本地格式转换工具",
+    "url": "https://freesvg.tech/",
+    "updatedAt": "2026-12-24",
+    "description": {
+      "zh": "面向 Cricut、Silhouette、激光切割与层叠纸艺的 SVG 切割文件库，提供免费与付费设计、多语言入门教程，以及浏览器本地 SVG 转 PNG/DXF/EPS 工具；免费设计通过 Download Pass 下载（访客可用但配额较少，Google 登录每日最多 10 个，含 Turnstile 人机校验），免费许可允许个人项目及销售成品实物，但不可转售或再分发源 SVG，付费定制与 Premium 设计通过 Etsy 另行购买",
+      "en": "SVG cut-file library for Cricut, Silhouette, laser cutting and layered paper crafts, with free and premium designs, multilingual beginner tutorials and browser-local SVG to PNG, DXF and EPS converters; free designs download through a Download Pass (guest access with a smaller quota, or Google sign-in for up to 10 free SVGs per day, protected by Turnstile), and the free license allows personal projects and selling finished physical products but not reselling or redistributing the source SVG, while premium and custom designs are sold via Etsy"
+    },
+    "logo": "freesvgtech_favicon.png",
+    "category": "illustrations",
+    "tags": ["切割", "打印素材", "免费可商用"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
