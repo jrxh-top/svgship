@@ -1542,5 +1542,21 @@
     "tags": ["切割", "打印素材", "免费可商用"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "ratioproof-print-crop-overlays",
+    "name": "RatioProof Print Crop Overlays",
+    "titleZh": "RatioProof Print Crop Overlays - 16 个打印裁切透明参考图层，免费下载 SVG 与 PNG",
+    "url": "https://ratioproof.772121051.workers.dev/print-crop-overlays",
+    "updatedAt": "2026-12-24",
+    "description": {
+      "zh": "提供 16 个居中打印裁切参考图层，覆盖 2:3、3:4、4:5、5:7、11:14、A4、US Letter 与方形 8 种画布比例（横竖各一），可一键下载包含纯矢量 SVG、同尺寸透明 PNG 与说明文件的免费 ZIP；许可允许用于个人及商业作品、销售成品且无需署名，但不可单独转售或再分发图层文件；同站另有免费浏览器打印尺寸编辑器与计算器，以及 $9 的离线 Seller Kit",
+      "en": "Sixteen centered print-crop overlay guides covering eight canvas shapes (2:3, 3:4, 4:5, 5:7, 11:14, A4, US Letter and square, in portrait and landscape), available as a free ZIP with pure vector SVGs, matching transparent PNGs and a README; the license allows use in personal and commercial artwork and selling finished work with no credit required, but the guide files may not be sold or redistributed as standalone assets — the site also offers a free browser print-size editor and calculator plus a $9 offline Seller Kit"
+    },
+    "logo": "ratioproof_favicon.svg",
+    "category": "tools",
+    "tags": ["打印素材", "SVG 导出"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
