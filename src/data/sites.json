@@ -1686,5 +1686,21 @@
     "tags": ["格式转换", "批量处理"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "pathmint",
+    "name": "Pathmint",
+    "titleZh": "Pathmint - Nano Banana 3 文本生成可编辑 SVG 与本地 SVG 工具箱",
+    "url": "https://svgpeel.com/",
+    "updatedAt": "2026-12-25",
+    "description": {
+      "zh": "用文本提示通过 Nano Banana 3 生成分层 SVG，并在浏览器内改字、裁剪或下载（试用期每浏览器 1 次免费生成，受 Cloudflare Turnstile 保护，共享额度用完即暂停）；公开的 10 个示例 SVG 均为纯矢量且无位图/外链，其中 7 个含文字的示例保留可编辑 text 元素（另提供 $19→$29 的价格编辑版）。另提供完全免费的本地工具：Text to SVG（可导出转曲单路径或可编辑文本）、Crop SVG、SVG Color Changer、SVG to CSS 与 SVG to PNG；无需账号，站点声明独立且不隶属于 Google",
+      "en": "Generate layered SVG from a text prompt with Nano Banana 3, then edit text, crop or download in the browser (the trial gives one free generation per browser while shared funds last, guarded by Cloudflare Turnstile); all ten published sample SVGs are pure vector with no bitmaps or external references, and the seven text examples keep editable text elements, with an additional $19 → $29 price-edit variant. Free local tools include Text to SVG (outlined single-path or editable-text output), Crop SVG, SVG Color Changer, SVG to CSS and SVG to PNG — no account required, and the site states it is independent and not affiliated with Google"
+    },
+    "logo": "pathmint_favicon.svg",
+    "category": "tools",
+    "tags": ["AI 生成", "编辑器", "格式转换"],
+    "pricing": "free",
+    "featured": false
   }
 ]
