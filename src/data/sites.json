@@ -1638,5 +1638,21 @@
     "tags": ["切割", "打印素材", "付费"],
     "pricing": "paid",
     "featured": false
+  },
+  {
+    "id": "ronda-gate",
+    "name": "Ronda Gate",
+    "titleZh": "Ronda Gate - 输入门牌号生成毫米级单件镂空 SVG 模板",
+    "url": "https://sample-room.gonzalodbruno.workers.dev/ronda-gate/",
+    "updatedAt": "2026-12-25",
+    "description": {
+      "zh": "免费门牌镂空模板生成器：输入 1–5 位数字与可选末尾字母，即时预览并下载毫米单位的 SVG（实测 26B 为约 138.29×74 mm 的单条 evenodd 复合路径，文字全部转曲，无需安装字体、无位图或外链）；号码仅在设备本地处理，无需注册。免费版仅限个人非商用，另提供免费字体样本 ZIP（TTF + 许可）；€8.90 的 Patreon 商用套件含街名、自定义尺寸、SVG/DXF 与 163 个独立形状，并允许销售成品标牌",
+      "en": "Free house-number stencil maker: enter 1–5 digits and an optional trailing letter to preview and download a millimetre-scale SVG (tested 26B gives a roughly 138.29 × 74 mm single even-odd compound path with outlined lettering, no font install, bitmaps or external references); numbers stay on the device and no sign-up is needed. The free SVG is for personal non-commercial use, a free font sample ZIP (TTF plus licence) is offered, and the €8.90 Patreon kit adds street names, custom sizes, SVG/DXF and 163 individual shapes with a licence to sell finished signs"
+    },
+    "logo": "rondagate_favicon.svg",
+    "category": "tools",
+    "tags": ["切割", "SVG 导出", "仅个人免费"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
