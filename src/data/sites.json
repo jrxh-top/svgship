@@ -1654,5 +1654,21 @@
     "tags": ["切割", "SVG 导出", "仅个人免费"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "copysprig-pixel-divider",
+    "name": "CopySprig Pixel Art Divider Maker",
+    "titleZh": "CopySprig Pixel Art Divider Maker - 手绘 7×7 像素印章生成 README 分隔线 SVG",
+    "url": "https://copysprig.com/pixel-divider/",
+    "updatedAt": "2026-12-25",
+    "description": {
+      "zh": "免费像素艺术分隔线生成器：在 7×7 网格中手绘或选择 Sprout/Heart/Cat 预设，以 4 组配色与 Repeat 开关实时预览，并下载 1128×88 的纯矢量透明 SVG 分隔线（viewBox 141×11，仅两条 path，无文字/位图/外链）；支持复制 Markdown 引用（![](./pixel-divider.svg)），并提供 1×–8× 画布的透明 PNG 导出（分隔线与单个印章）；全部在浏览器本地完成、无需注册，可选统计默认关闭",
+      "en": "Free pixel-art divider maker: draw a 7 × 7 stamp or pick the Sprout, Heart or Cat preset, preview with four colour pairs and a Repeat toggle, then download a 1128 × 88 pure vector transparent SVG divider (viewBox 141 × 11, just two paths, no text, raster or external references); copy the Markdown embed (![](./pixel-divider.svg)) or export transparent PNGs at 1×–8× scale for the divider and the single stamp — everything runs locally in the browser with no account, and analytics is opt-in"
+    },
+    "logo": "copysprig_favicon.svg",
+    "category": "tools",
+    "tags": ["编辑器", "SVG 导出"],
+    "pricing": "free",
+    "featured": false
   }
 ]
