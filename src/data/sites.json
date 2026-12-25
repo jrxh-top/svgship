@@ -1622,5 +1622,21 @@
     "tags": ["彩色", "3D", "免费可商用"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "useful-goods-co-svg-cut-files",
+    "name": "Useful Goods Co - SVG Cut Files",
+    "titleZh": "Useful Goods Co - SVG 切割文件专区，Cricut 与激光切割付费图包",
+    "url": "https://usefulgoodsco.com/svg-cut-files/",
+    "updatedAt": "2026-12-25",
+    "description": {
+      "zh": "Useful Goods Co 的付费 SVG 切割文件专区，列出 240 个面向 Cricut、Silhouette、Glowforge 与 LightBurn 的图包（多为 $3.49–$3.90）；产品页列明所含设计数量与格式（如 Retro Pie Counter 包含 24 组设计，各有分层 SVG、单色 SVG、DXF、EPS、300 dpi 透明 PNG 与白底 JPG，并附入门指南 PDF 与商用许可 PDF）；许可允许每款设计销售最多 500 件成品且无需署名，禁止转售或分享数字文件；站点披露产品由 AI 辅助制作，通过 Stripe 付款后即时下载",
+      "en": "Useful Goods Co's paid SVG cut-file section lists 240 bundles for Cricut, Silhouette, Glowforge and LightBurn (mostly $3.49–$3.90); product pages list the included design count and formats — for example the Retro Pie Counter bundle has 24 designs, each as colour-layered SVG, 1-colour SVG, DXF, EPS, 300 dpi transparent PNG and white-background JPG, plus a Start Here guide PDF and a commercial licence PDF; the licence allows selling up to 500 finished physical products per design with no credit while resale or sharing of the digital files is excluded — the site discloses AI-assisted product creation and delivers files instantly after Stripe checkout"
+    },
+    "logo": "usefulgoodsco_favicon.svg",
+    "category": "illustrations",
+    "tags": ["切割", "打印素材", "付费"],
+    "pricing": "paid",
+    "featured": false
   }
 ]
