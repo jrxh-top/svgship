@@ -1590,5 +1590,21 @@
     "tags": ["SVG 导出", "字体排版", "编辑器"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "adentools-qr-code-generator",
+    "name": "Adentools QR Code Generator",
+    "titleZh": "Adentools QR Code Generator - 免费生成二维码并导出纯矢量 SVG/PNG",
+    "url": "https://adentools.com/tools/qr-code-generator/",
+    "updatedAt": "2026-12-25",
+    "description": {
+      "zh": "免费的在线二维码生成器：输入网址或文本即可在浏览器本地生成二维码，可选黑白或 Adentools 绿色配色、添加居中 Logo，并导出 SVG 或 PNG；实测 SVG 为 1056×1056 纯矢量文件（仅 1 个背景矩形 + 1 个模块路径，无文字、位图或外链），PNG 为同尺寸 1056×1056。Link/text 与 Logo 处理均在本地完成，可选的 Image to QR 会上传临时图片并明示 7 天有效期；无需注册、无广告。",
+      "en": "Free online QR code generator: type a URL or text to create a QR code locally in the browser, choose black & white or Adentools green, optionally add a centered logo, and download SVG or PNG — the tested SVG is a 1056 × 1056 pure vector file (one background rect plus one module path, no text, raster or external references) and the PNG is 1056 × 1056; link/text and logo handling stay local, the optional Image to QR mode uploads a temporary image with a clearly disclosed 7-day expiry, and there is no sign-up or advertising."
+    },
+    "logo": "adentools_favicon.png",
+    "category": "tools",
+    "tags": ["SVG 导出", "打印素材"],
+    "pricing": "free",
+    "featured": false
   }
 ]
