@@ -1606,5 +1606,21 @@
     "tags": ["SVG 导出", "打印素材"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "reefforge-free-sample",
+    "name": "ReefForge FREE Sample",
+    "titleZh": "ReefForge FREE Sample - 12 个钓鱼与海洋主题游戏图标，免费 SVG 样本包",
+    "url": "https://payhip.com/b/YoiTX",
+    "updatedAt": "2026-12-25",
+    "description": {
+      "zh": "ReefForge 免费样本包：12 个钓鱼与海洋主题游戏图标（金枪鱼、海怪、鱼竿、宝箱、魔鬼鱼、帆船、船锚、瀑布池、紫水晶尖塔、珊瑚、完成任务、钓鱼奖章），页面标注含 12 个可编辑 SVG 与 128/256 px 透明 PNG（共 36 个文件），现已追加 6 个 3D 渲染图标样本（30 个透明 PNG、2 个可编辑 Blender 场景与图集/索引 JSON）；AI 辅助原创美术，许可允许个人及商业成品使用、无需署名，但不可单独转售或再分发（无独占权）；免费包需通过 Payhip 免费结账领取（邮箱 + 人机验证），付费完整包 $1.99",
+      "en": "ReefForge free sample pack: 12 fishing and maritime game icons (Tuna, Kraken, Fishing rod, Treasure chest, Fantasy manta ray, Expedition sailboat, Compact anchor, Waterfall pool, Amethyst spire, Antler coral, Quest completed, Angler medal), listed as 12 editable SVG plus transparent PNGs at 128 and 256 px (36 files), now with an added six-icon 3D rendered sample (30 transparent PNGs, 2 editable Blender scenes and an atlas/index JSON); AI-assisted original artwork under terms that allow personal and commercial end-product use with no attribution but forbid standalone resale or redistribution and grant no exclusivity — the free pack is claimed through Payhip's free checkout (email plus human verification), and the paid full pack is $1.99"
+    },
+    "logo": "reefforge_favicon.svg",
+    "category": "icons",
+    "tags": ["彩色", "3D", "免费可商用"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
