@@ -1670,5 +1670,21 @@
     "tags": ["编辑器", "SVG 导出"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "kitbop-svg-to-png",
+    "name": "KitBop SVG to PNG and JPG",
+    "titleZh": "KitBop SVG to PNG and JPG - 浏览器本地 SVG 转 PNG/JPG 与批量 ZIP 导出",
+    "url": "https://kitbop.com/convert-to-jpg",
+    "updatedAt": "2026-12-25",
+    "description": {
+      "zh": "在浏览器本地把自包含 SVG 转为指定宽高或倍数的 PNG、带背景色的 JPG，或把 SVG 缩放后继续存为矢量 SVG；实测 300×200 SVG 按宽 1200 导出 1200×800 PNG，批量两枚 SVG 转 JPG 并打包 ZIP，SVG 缩放到 600 宽仍保留原 viewBox 与路径；支持最多 30 个文件 / 60 MB、单图 24 MP、单个静态 SVG 4 MB，文件不上传。免费版该工具每日 3 次并带广告，Plus 为 $4/月（按年计费）",
+      "en": "Convert self-contained SVGs locally in the browser into PNGs at a chosen width, height or scale, JPGs with a chosen background colour, or a resized vector SVG; tested a 300 × 200 SVG exported as a 1200 × 800 PNG at width 1200, two SVGs batch-converted to JPG and zipped, and SVG-to-SVG at width 600 kept the original viewBox and paths. Up to 30 files / 60 MB total, 24 MP per image and 4 MB per static SVG, with files never uploaded; the free tier includes 3 uses a day for this tool with ads, and Plus is $4/mo billed yearly"
+    },
+    "logo": "kitbop_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "批量处理"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
