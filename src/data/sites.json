@@ -1702,5 +1702,21 @@
     "tags": ["AI 生成", "编辑器", "格式转换"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "jigsawmake",
+    "name": "JigsawMake",
+    "titleZh": "JigsawMake - 免费在线拼图生成器，照片转 SVG/DXF 切割文件",
+    "url": "https://jigsawmake.com/",
+    "updatedAt": "2026-12-28",
+    "description": {
+      "zh": "免费在线拼图生成器：上传照片后可在矩形、圆形、心形、星形、椭圆 5 种轮廓中设置尺寸与 2–1,000 片拼图，并在浏览器内导出切割文件；实测上传 800×600 PNG 生成 254×191 mm、12 片（4×3）布局，Cut Lines SVG（2,576 字节）仅含 svg/path、无嵌入位图与文字，另可下载 Image + lines SVG、DXF（AC1015）、PNG 与 STL。下载无需注册且切割线无水印；免费分享链接 30 天后过期，Premium（$2.99 起通票、$11.99/月）可移去广告并保持链接有效，站点提供隐私政策与条款",
+      "en": "Free online jigsaw puzzle maker: upload a photo, pick from five outlines (rectangle, circle, heart, star, oval) with custom dimensions and 2–1,000 pieces, and export cut files in the browser; tested an uploaded 800 × 600 PNG producing a 254 × 191 mm, 12-piece (4 × 3) layout whose Cut Lines SVG (2,576 bytes) contains only svg/path with no embedded bitmap or text, plus Image + lines SVG, DXF (AC1015), PNG and STL downloads. Downloads need no sign-up and the cut lines carry no watermark; free share links expire after 30 days, and Premium ($2.99+ passes, $11.99/mo) removes ads and keeps links live. Privacy policy and terms are available"
+    },
+    "logo": "jigsawmake_favicon.png",
+    "category": "tools",
+    "tags": ["SVG 生成器", "切割", "CAD", "打印素材"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
