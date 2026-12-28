@@ -1718,5 +1718,21 @@
     "tags": ["SVG 生成器", "切割", "CAD", "打印素材"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "svghive",
+    "name": "SVG Hive",
+    "titleZh": "SVG Hive - PNG/JPG 转分层 SVG 切割文件，支持 Cricut 与 Silhouette",
+    "url": "https://svghive.com/png-to-svg-converter/",
+    "updatedAt": "2026-12-28",
+    "description": {
+      "zh": "免费浏览器本地 PNG/JPG 转 SVG 切割文件工具：可选单色、分层（2–8 色，每个乙烯基颜色一层）或全彩模式，支持去背景、除杂点、圆角平滑与设定宽度；实测上传 400×400 PNG 约 0.2 秒完成描摹（4 色、8 片段、约 40 KB），下载的 SVG（40,484 字节）仅含 svg/title/desc/g/path，4 个颜色图层，无嵌入位图、外链与文字，按 6×6 in 设置输出 width=6in height=6in viewBox=0 0 1600 1600；无需注册、图片不上传。站点另提供 SVG Checker for Cricut、SVG to DXF 与 SVG to PNG，并销售付费 SVG 素材与 Premium 会员，故为免费增值模式",
+      "en": "Free in-browser PNG/JPG to SVG cut file converter: choose Single color, Layered (2–8 colours, one layer per vinyl colour) or Full color, with background removal, speck cleanup, corner smoothing and width-on-mat sizing; tested a 400 × 400 PNG traced locally in about 0.2 s (4 colours, 8 pieces, ~40 KB), and the downloaded SVG (40,484 bytes) contains only svg/title/desc/g/path across four colour layers with no embedded raster, external links or text, output at width=6in height=6in viewBox 0 0 1600 1600 for the chosen 6 × 6 in size. No sign-up and images never upload. The site also offers an SVG Checker for Cricut, SVG to DXF and SVG to PNG converters plus paid SVG designs and a Premium Membership, so it is freemium"
+    },
+    "logo": "svghive_favicon.png",
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "切割", "打印素材", "隐私"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
