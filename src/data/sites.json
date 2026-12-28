@@ -1750,5 +1750,21 @@
     "tags": ["切割", "CAD", "打印素材", "需署名"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "openbrowsertools-svg-to-png",
+    "name": "OpenBrowserTools SVG to PNG Converter",
+    "titleZh": "OpenBrowserTools SVG to PNG 转换器 - 自定义尺寸与透明背景导出",
+    "url": "https://openbrowsertools.com/tools/svg-to-png",
+    "updatedAt": "2026-12-28",
+    "description": {
+      "zh": "免费浏览器本地 SVG 转 PNG 转换器：可打开 SVG 文件或粘贴 SVG 代码，按倍数或输入单边像素设定尺寸，并选择透明、白色、黑色或自定义背景色；实测内置 400×240 示例按 3× 导出 mountains.png 为 1200×720、86,504 字节且四角透明（alpha 0）。界面标明限制：单个静态 SVG ≤5 MB 且 ≤50,000 个元素、输出边长 ≤16,384 px；无需注册，页面声明文件不离开设备，带隐私政策页，页面仅有一条标注 Sponsored 的赞助链接",
+      "en": "Free in-browser SVG to PNG converter: open an SVG file or paste SVG markup, set the output by scale or one side in pixels, and choose a transparent, white, black or custom background; tested the built-in 400 × 240 sample exported at 3× as mountains.png, 1,200 × 720 px, 86,504 bytes with transparent corners (alpha 0). Limits are shown in the UI: one static SVG up to 5 MB and 50,000 elements, output sides up to 16,384 px. No sign-up is needed, the page states files never leave the device, a privacy policy page is available, and ads are limited to a single labelled Sponsored link in the sponsor rail"
+    },
+    "logo": "openbrowsertools_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "隐私"],
+    "pricing": "free",
+    "featured": false
   }
 ]
