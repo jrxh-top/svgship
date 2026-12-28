@@ -1766,5 +1766,21 @@
     "tags": ["格式转换", "隐私"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "qrtester-bulk-qr-code-generator",
+    "name": "QR Tester",
+    "titleZh": "QR Tester 批量二维码生成器 - Excel/CSV 一次导出 SVG 二维码 ZIP",
+    "url": "https://qrtester.com/bulk-qr-code-generator",
+    "updatedAt": "2026-12-28",
+    "description": {
+      "zh": "免费批量二维码生成器：上传含 id、url（可选 page）列的 CSV/XLSX（最多 500 行 / 5 MB），在浏览器本地生成 PNG 或 SVG 二维码 ZIP，并在下载前逐个回读校验；实测 3 行 CSV 选择 SVG 后打包为 qr-codes.zip（2,530 字节，含 manifest.csv 与按行 ID 命名的 codes/T001.svg 等），SVG 为 rect+path 纯矢量（width=561 height=561 viewBox 0 0 33 33，无 image/foreignObject 或 base64）。无需注册；可附加每张 8 枚的 US Letter 打印标签，另有 Check a PDF 标签页用同一表格校对印刷 PDF，完整打印报告为计划中的付费功能",
+      "en": "Free bulk QR code generator: upload a CSV/XLSX with id and url columns (optional page, up to 500 rows / 5 MB) to build a ZIP of PNG or SVG codes in the browser, with each code scanned back and compared to its row URL before download; tested a 3-row CSV exported as SVG producing qr-codes.zip (2,530 bytes) with manifest.csv and codes/T001.svg–T003.svg named by row ID, where each SVG is pure vector rect + path (width 561, height 561, viewBox 0 0 33 33, no image/foreignObject or base64). No sign-up is needed; optional printable labels (8 per US Letter sheet) and a separate Check a PDF tab compare a print PDF against the same spreadsheet, while a full print report is listed as a planned paid feature"
+    },
+    "logo": "qrtester_favicon.svg",
+    "category": "tools",
+    "tags": ["SVG 导出", "批量处理", "打印素材"],
+    "pricing": "free",
+    "featured": false
   }
 ]
