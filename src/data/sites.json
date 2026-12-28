@@ -1734,5 +1734,21 @@
     "tags": ["格式转换", "描摹", "切割", "打印素材", "隐私"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "lasercutready-six-tile-square-root-spiral",
+    "name": "LaserCutReady — Six-Tile Square-Root Spiral",
+    "titleZh": "LaserCutReady 六片平方根螺旋 - 免费激光切割 SVG/DXF 图纸（CC BY 4.0）",
+    "url": "https://lasercutready.com/projects/six-tile-square-root-spiral",
+    "updatedAt": "2026-12-28",
+    "description": {
+      "zh": "免费公制激光切割 DIY 图纸（CC BY 4.0，需署名）：六片直角三角形拼出平方根螺旋，01-parts.svg 为 215×100 mm、viewBox 0 0 215 100 的纯几何切割文件（6 个 polygon，无文字/位图/外链），01-parts.dxf 为 AC1024，另附拼装示意 SVG 与文字指南；project-files.zip 共 6 个文件且 SHA-256 与 manifest.json 一致。无需登录、邮箱或购买，页面标注 Amazon 联盟链接并说明当前未投放 AdSense；图纸为数字校验版本、未实际切割，站点提示使用前先确认比例与材料",
+      "en": "Free metric laser-cut DIY plan under CC BY 4.0 (attribution required): six right-triangle tiles build a square-root spiral, with 01-parts.svg as a 215 × 100 mm pure-geometry cut file (viewBox 0 0 215 100, six polygons, no text, raster or external references), 01-parts.dxf in AC1024, plus an illustrated assembly guide and text walkthrough; project-files.zip holds 6 files whose SHA-256 hashes match manifest.json. No login, email or purchase is needed; the page marks Amazon affiliate links as paid/sponsored and states Google AdSense ads are not currently displayed. The files are digitally checked but not physically fabricated, and the site advises confirming scale and stock before cutting"
+    },
+    "logo": "lasercutready_favicon.ico",
+    "category": "illustrations",
+    "tags": ["切割", "CAD", "打印素材", "需署名"],
+    "pricing": "free",
+    "featured": false
   }
 ]
