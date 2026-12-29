@@ -1846,5 +1846,21 @@
     "tags": ["格式转换", "描摹", "SVG 导出"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "imagecraftkit-svg-to-png",
+    "name": "ImageCraftKit SVG to PNG",
+    "titleZh": "ImageCraftKit SVG to PNG - 浏览器本地按原始尺寸栅格化 SVG 的转换器",
+    "url": "https://imagecraftkit.com/svg-to-png",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "免费浏览器本地 SVG 转 PNG 工具：实测上传 200×120 测试 SVG 输出 test-icon.png（2,543 字节，200×120，采样像素为 #1D3557、#E63946、#FFFFFF）；仅支持自包含 SVG（不支持脚本与外链资源），按 SVG 固有尺寸栅格化、无缩放选项。页面另可选 JPEG、WebP、PDF、ICO、AVIF、BMP、TIFF、GIF 输出；限制为单批最多 12 个文件、单文件 20 MB / 16 MP / 6000 px；无需注册、不上传、无水印，Google Analytics 询问可拒绝并附隐私政策；站点一次性 Pro（$19.99）只针对超过 12 张的压缩批量。注：/svg-to-png 页脚 Licenses 相对路径链接 404，文件可在 /engine/formats/LICENSES.txt 访问",
+      "en": "Free in-browser SVG to PNG converter: tested a 200 × 120 test SVG that produced test-icon.png (2,543 bytes, 200 × 120; sampled pixels #1D3557, #E63946 and #FFFFFF). Only self-contained SVGs are accepted (scripts and external resources are unsupported) and output is rasterized at the SVG's intrinsic size with no scale control. The page also offers JPEG, WebP, PDF, ICO, AVIF, BMP, TIFF and GIF output; limits are 12 files per batch and 20 MB / 16 MP / 6,000 px per file. No sign-up, upload or watermark; the Google Analytics prompt can be declined and a privacy policy is linked; the site's one-time Pro plan ($19.99) only covers compression batches above 12 files. Note: the footer Licenses link on /svg-to-png is a broken relative path; the file loads at /engine/formats/LICENSES.txt"
+    },
+    "logo": "imagecraftkit_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "批量处理"],
+    "pricing": "free",
+    "featured": false
   }
 ]
