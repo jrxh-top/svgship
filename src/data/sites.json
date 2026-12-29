@@ -1782,5 +1782,21 @@
     "tags": ["SVG 导出", "批量处理", "打印素材"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "marksmith",
+    "name": "Marksmith",
+    "titleZh": "Marksmith - 免费 SVG Logo 构造网格与几何标注导出工具",
+    "url": "https://marksmith.cc/",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "免费浏览器内 Logo 构造网格编辑器：导入 SVG 后自动建议引导线与锚点（实测导入 200×200 测试 SVG 识别 7 条自动引导线、8 个路径锚点，并标注 140 u、140 u、60 u、R 70 u 等尺寸），可调整构造样式与版式后导出展示图；实测 SVG 导出 marksmith-sheet.svg 为 23,416 字节（1600×1600，viewBox 0 0 1000 1000，14 条路径、8 个矩形、6 条线、2 个圆与 17 处尺寸文字，无位图、base64 或外链），另可导出 1600×1600 PNG（150,641 字节）与 PDF（226,032 字节，界面明确标注为 PDF (raster artwork) 位图版式）。免费且无需账号，仅支持桌面与平板，统计分析需主动同意，含隐私政策与条款",
+      "en": "Free in-browser logo construction grid editor: import an SVG and the Studio suggests guides and anchors (a 200 × 200 test SVG produced 7 automatic guides and 8 path anchors with 140 u, 140 u, 60 u and R 70 u dimensions), then adjust the construction style and layout before exporting the sheet. The tested SVG export marksmith-sheet.svg is 23,416 bytes (1600 × 1600, viewBox 0 0 1000 1000, 14 paths, 8 rects, 6 lines, 2 circles and 17 dimension labels, with no bitmaps, base64 or external references); PNG export measured 1600 × 1600 at 150,641 bytes and PDF export 226,032 bytes, labelled \"PDF (raster artwork)\" in the UI. Free without an account, desktop and tablet only, analytics is opt-in, with privacy policy and terms pages"
+    },
+    "logo": "marksmith_favicon.svg",
+    "category": "tools",
+    "tags": ["编辑器", "SVG 导出", "品牌Logo"],
+    "pricing": "free",
+    "featured": false
   }
 ]
