@@ -1926,5 +1926,21 @@
     "tags": ["SVG 导出", "图表", "SVG 生成器"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "openbrowsertools-svg-to-dxf",
+    "name": "OpenBrowserTools SVG to DXF Converter",
+    "titleZh": "OpenBrowserTools SVG to DXF 转换器 - 本地转换并叠加核对尺寸与开放路径",
+    "url": "https://openbrowsertools.com/tools/svg-to-dxf",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "免费浏览器本地 SVG 转 DXF 转换器：实测 Load sample 后叠加核对重新打开的 DXF（120×60 mm、150% 缩放、2 条闭合 + 1 条开放路径、62 个点，原图外轮廓 80×40，并提示文字被省略）；点击 Download DXF 得到 drawing.dxf（2,425 字节，DXF AC1015，$INSUNITS=4 毫米，CLOSED/OPEN 两层共 3 个 LWPOLYLINE）。支持 ≤1,000,000 字节的静态 UTF-8 SVG，可选毫米/英寸、按 SVG 尺寸或已知宽高缩放、Draft/Standard/Fine 曲线精度（最多 120,000 点）；转换在浏览器本地完成、不上传、无需注册；有 Privacy 与 Terms 页，赞助区仅一条标注 Sponsored 的链接（TypingTestRank.com，rel=\"sponsored\"）",
+      "en": "Free in-browser SVG to DXF converter: after Load sample, the overlay showed the reopened DXF at 120 × 60 mm, 150% scale with 2 closed + 1 open path and 62 points against the original 80 × 40 outline, and flagged the omitted live text; Download DXF produced drawing.dxf (2,425 bytes, DXF AC1015, $INSUNITS=4 millimetres, three LWPOLYLINE entities on CLOSED and OPEN layers). Accepts a static UTF-8 SVG up to 1,000,000 bytes, offers millimetres or inches, scale by SVG size / known width / known height, and Draft / Standard / Fine curve detail with a 120,000-point cap. Conversion runs in the browser with no upload or sign-up; Privacy and Terms pages are linked and the sponsor rail holds a single labelled Sponsored link (TypingTestRank.com, rel=\"sponsored\")"
+    },
+    "logo": "openbrowsertools_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "CAD"],
+    "pricing": "free",
+    "featured": false
   }
 ]
