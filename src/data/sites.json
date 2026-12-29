@@ -1798,5 +1798,21 @@
     "tags": ["编辑器", "SVG 导出", "品牌Logo"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "three-marks-in-use",
+    "name": "Three Marks in Use",
+    "titleZh": "Three Marks in Use - 三枚原创品牌符号的 SVG 应用与 24px 识别度研究",
+    "url": "https://pankov-d.github.io/field-notes/three-marks/",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "Offline Helpers 的 SVG 品牌符号研究页面：三枚原创符号 Small Hours（月牙与星）、Kite Yard School（三角风筝）与 Foldwell（折角）分别用于唱片封套、活动证件与纸箱包装，并各附 24 px 小尺寸版本对比。整页为内联 SVG（3 个 symbol 经 6 次 use 引用，共 8 个内联 SVG），无脚本、外链请求、位图或 base64，并设置严格 CSP；纸箱纹样以白色单格描边演示如何检查重复接缝，并链接到免费的 Repeatfolio 接缝检查器（可选 $17 Pro）。页脚说明这是为虚构项目制作的原创 AI 辅助研究",
+      "en": "An Offline Helpers SVG mark study: three original symbols — Small Hours (crescent and star), Kite Yard School (triangle kite) and Foldwell (folded corner) — applied to a record sleeve, an event pass and a carton, each paired with a 24 px version. The whole page is inline SVG (3 symbols referenced 6 times via <use>, 8 inline SVGs in total) with no scripts, external requests, bitmaps or base64, and a strict CSP; the carton pattern uses a white tile outline to show how to check a repeat seam and links to the free Repeatfolio seam checker (optional $17 Pro). The footer discloses original, AI-assisted studies for fictional projects"
+    },
+    "logo": "threemarks_favicon.svg",
+    "category": "inspiration",
+    "tags": ["品牌Logo", "矢量插画", "SVG 实验"],
+    "pricing": "free",
+    "featured": false
   }
 ]
