@@ -1830,5 +1830,21 @@
     "tags": ["格式转换", "描摹", "SVG 导出"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "anykey-png-to-svg",
+    "name": "AnyKey PNG to SVG",
+    "titleZh": "AnyKey PNG to SVG - 本地描摹扁色 PNG 为 SVG 路径（可调色数与透明阈值）",
+    "url": "https://anykey.tools/png-to-svg/",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "免费浏览器本地扁色 PNG 描摹工具：可调颜色数（2–16，默认 4）与透明阈值（1–255，默认 128），提供前后对比与缩放预览；实测上传 240×240 测试 PNG 输出 anykey-test-tracepng.svg（1,601 字节，仅含 svg 与 path 共 3 条路径，width/height 240、viewBox 0 0 240 240、shape-rendering=crispEdges，无位图、base64 或外链）。限制为 PNG ≤4 MP 与 ≤32 MiB；按像素网格描摹、无贝塞尔平滑，最多合并 300,000 条边；文件不上传，明示使用 PostHog 与无 Cookie Google Analytics 且页脚可关闭，另提供许可与源码 ZIP 下载",
+      "en": "Free in-browser flat-colour PNG tracer: adjust the palette size (2–16, default 4) and alpha cutoff (1–255, default 128) with before/after comparison and zoom; tested a 240 × 240 PNG that produced anykey-test-tracepng.svg (1,601 bytes, only svg and path with 3 paths, width/height 240, viewBox 0 0 240 240, shape-rendering crispEdges, no bitmaps, base64 or external references). Limits are PNG up to 4 MP and 32 MiB; tracing follows the pixel grid without Bézier smoothing and caps edges at 300,000 before merging. Files stay on the device; PostHog and cookie-less Google Analytics are disclosed with an opt-out in the footer, and a licences and source code ZIP is provided"
+    },
+    "logo": "anykey_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "SVG 导出"],
+    "pricing": "free",
+    "featured": false
   }
 ]
