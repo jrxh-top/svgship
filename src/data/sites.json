@@ -1862,5 +1862,21 @@
     "tags": ["格式转换", "批量处理"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "3dconverter-dxf-to-svg",
+    "name": "3D Converter DXF to SVG",
+    "titleZh": "3D Converter DXF to SVG - 云端 ezdxf 将 2D DXF 转为干净 SVG（需验证账号与积分）",
+    "url": "https://3dconverter.org/convert/dxf-to-svg",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "云端 DXF 转 SVG 转换器：由服务端 ezdxf 渲染 2D 模型空间几何（直线、多段线、圆、弧、椭圆、样条、填充、块参照）为清洗后的 SVG（带有限 viewBox，保留图层/ACI 颜色，排除 3D 高程、图纸空间与代理对象）。转换需验证账号并消耗积分，界面显示 “Sign in to convert in the cloud”，本次审核未能端到端实测转换；免费账号每月 5 个云端 CAD 积分（普通 1 分、高精度 2 分，失败任务不扣分），单文件上限 50 MB、保留 24 小时记录；Pro $9.90/月含 100 积分与 500 MB，另有 $9/$15/$39 一次性积分包；站点无广告脚本，附隐私政策、条款与定价页",
+      "en": "Cloud DXF to SVG converter: a server-side ezdxf worker renders 2D modelspace geometry (lines, polylines, circles, arcs, ellipses, splines, hatches, block inserts) into sanitized SVG with a finite viewBox, keeping layer/ACI colours and leaving out 3D elevation, paper-space layouts and proxy objects. Conversion is gated by a verified account and credits — the page shows 'Sign in to convert in the cloud', so no live conversion was run in this audit. A free verified account gets 5 cloud CAD credits per month (1 for standard detail, 2 for high detail; failed jobs release credits) with a 50 MB file limit and 24-hour history; Pro is $9.90/month with 100 credits and 500 MB files, plus one-time credit packs at $9 / $15 / $39. No ad scripts; Privacy, Terms and Pricing pages are provided"
+    },
+    "logo": "3dconverter_favicon.png",
+    "category": "tools",
+    "tags": ["格式转换", "CAD"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
