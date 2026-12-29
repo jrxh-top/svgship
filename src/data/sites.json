@@ -1814,5 +1814,21 @@
     "tags": ["品牌Logo", "矢量插画", "SVG 实验"],
     "pricing": "free",
     "featured": false
+  },
+  {
+    "id": "dasserv-png-to-svg",
+    "name": "DASSERV – PNG to SVG",
+    "titleZh": "DASSERV - 浏览器本地 PNG/JPG/WebP 转 SVG 矢量描摹工具",
+    "url": "https://dasserv.online/zh/tools/vector",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "中文界面的浏览器本地位图转 SVG 工具：上传 PNG/JPG/WebP 并选择 2/4/8/16/32 色，提取标志、草图或扁平插画轮廓生成可编辑路径；实测 300×300 测试 PNG 输出 001-dasserv-test-vector.svg（6,096 字节，仅含 svg 与 path 共 41 条路径，viewBox 0 0 300 300，无位图、base64 或外链）。支持最大 120 MB / 32 MP 文件；同一 IP 每天共享 5 次免费处理机会（柏林时间午夜重置，开始处理即计次），Pro 解除每日限制，界面会显示剩余次数；文件在浏览器本地处理不上传，但站点声明记录 IP、访问页面、来源域名、浏览器信息及使用/下载次数",
+      "en": "Chinese-language in-browser raster-to-SVG tracer: upload PNG/JPG/WebP, pick 2/4/8/16/32 colours and trace logos, sketches or flat illustrations into editable paths; tested a 300 × 300 PNG that produced 001-dasserv-test-vector.svg (6,096 bytes, only svg and path with 41 paths, viewBox 0 0 300 300, no bitmaps, base64 or external references). Supports files up to 120 MB / 32 MP; the same IP shares 5 free runs per day (reset at Berlin midnight, counted once processing starts) with Pro removing the daily limit and remaining quota shown in the UI. Files are processed in the browser without upload, while the site states it logs IP address, visited pages, referrer, browser info and usage/download counts"
+    },
+    "logo": "dasserv_favicon.svg",
+    "category": "tools",
+    "tags": ["格式转换", "描摹", "SVG 导出"],
+    "pricing": "freemium",
+    "featured": false
   }
 ]
