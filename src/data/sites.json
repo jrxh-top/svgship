@@ -1878,5 +1878,21 @@
     "tags": ["格式转换", "CAD"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "pocket-8",
+    "name": "Pocket 8",
+    "titleZh": "Pocket 8 - 8 个免费线性 SVG 图标与离线换色工具（含 512px 透明 PNG）",
+    "url": "https://healerchoinz.gumroad.com/l/pocket8free",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "Gumroad 免费图标包（结账输入 0）：1 个 72.7 KB ZIP 内含 8 个线性 SVG 图标（对话、卡片、箭头、播放、相机、哑铃、太阳、帐篷）、8 个 512px 透明 PNG，以及可离线运行的换色工具 Start.html；许可允许个人与商业项目使用，但不得单独转售或再分发图标；披露 AI 辅助创作，并链接付费的 Pocket 72 完整包与免费换色教程。Gumroad 免费结账需邮箱，本次审核未解包 ZIP，以产品页、封面与所列内容为依据",
+      "en": "Free Gumroad icon pack (enter 0 at checkout): one 72.7 KB ZIP with 8 outline SVG icons (chat, card, arrow, play, camera, dumbbell, sun, tent), 8 transparent 512 px PNGs and an offline color picker (Start.html). The licence allows personal and commercial projects but forbids reselling or redistributing the standalone icons; AI assistance is disclosed, with links to the paid Pocket 72 full set and a free recoloring guide. Gumroad's free checkout asks for an email address, so the ZIP was not unpacked in this audit; the listing is based on the product page, cover and listed contents"
+    },
+    "logo": "pocket8_favicon.png",
+    "category": "icons",
+    "tags": ["线性", "SVG 图标", "免费可商用"],
+    "pricing": "free",
+    "featured": false
   }
 ]
