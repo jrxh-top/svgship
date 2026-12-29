@@ -1910,5 +1910,21 @@
     "tags": ["CAD", "3D", "切割"],
     "pricing": "freemium",
     "featured": false
+  },
+  {
+    "id": "palettenest-chart-legend-checker",
+    "name": "PaletteNest Chart Legend Checker",
+    "titleZh": "PaletteNest Chart Legend Checker - 色盲友好的图表配色检查与 SVG 图例导出",
+    "url": "https://colorharmonyguide.com/tools/color-blind-chart-legend.html",
+    "updatedAt": "2026-12-29",
+    "description": {
+      "zh": "浏览器本地的色盲友好图表配色检查器：输入 2–8 个系列色并按 Original / 红色盲 / 绿色盲 / 蓝色盲模拟预览，找出最接近的一对颜色并可替换单色；实测默认 4 色（#CC5436、#588C42、#22759D、#E2A843）下载 legend-svg.svg（1,759 字节，340×191，viewBox 0 0 340 191），每系列带不同标记形状（圆、方、三角形等）、形状名、色块与 HEX 标签，纯矢量无位图/base64/外链，标签为 Arial 与等宽字体的活文字（未转曲，不适合切割）。无需注册、无水印、免费且计算在本机完成；站点附 About、Privacy、Terms 与 Editorial Policy 页，无广告脚本",
+      "en": "In-browser colour-blind chart palette checker: enter two to eight series colours and preview them under Original, Protanopia, Deuteranopia and Tritanopia simulations, find the closest pair and replace one colour; tested the default four colours (#CC5436, #588C42, #22759D, #E2A843) and downloaded legend-svg.svg (1,759 bytes, 340 × 191, viewBox 0 0 340 191) with a distinct marker shape per series (circle, square, triangle …), shape name, colour chip and hex label. The SVG is genuine vector with no images, base64 or external references; labels are live Arial/monospace text, so it is not outlined for cutting. Free, no sign-up or watermark, calculations stay in the browser; the site has About, Privacy, Terms and Editorial Policy pages and no ad scripts"
+    },
+    "logo": "palettenest_favicon.svg",
+    "category": "tools",
+    "tags": ["SVG 导出", "图表", "SVG 生成器"],
+    "pricing": "free",
+    "featured": false
   }
 ]
