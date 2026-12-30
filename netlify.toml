@@ -1,0 +1,9 @@
+# Netlify 部署配置：Next.js 由 OpenNext 适配器自动识别并处理
+# 注意：不要开启 next.config.ts 的 output: 'standalone'（仅自托管 Node 需要）
+[build]
+  command = "pnpm build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  PNPM_VERSION = "9"
