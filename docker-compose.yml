@@ -1,0 +1,24 @@
+# 宝塔面板 Docker 编排：项目目录下执行 `docker compose up -d --build` 构建并启动
+services:
+  svgship:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # 国内服务器默认使用 npmmirror，如需官方源改为 https://registry.npmjs.org
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmmirror.com}
+        # 构建时若无法访问 Google Fonts（next/font 需联网拉取），取消注释并填入可用代理地址
+        # HTTP_PROXY: http://<代理地址>:<端口>
+        # HTTPS_PROXY: http://<代理地址>:<端口>
+    image: svgship:latest
+    container_name: svgship
+    restart: unless-stopped
+    ports:
+      # 宿主机端口可通过 APP_PORT 覆盖，默认 3000
+      - '${APP_PORT:-3000}:3000'
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      PORT: 3000
+      # /api/submit 创建 GitHub Issue 所需，可在同级 .env 文件或宝塔环境变量中配置
+      GITHUB_PAT: ${GITHUB_PAT:-}
